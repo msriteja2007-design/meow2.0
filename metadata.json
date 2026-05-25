@@ -1,0 +1,9 @@
+{
+  "name": "MeowMate",
+  "description": "Your cozy companion for feline care. Track your cat's feeding schedules, reminders, diary entries, health diagnostics, and expenses, and access standard Flutter starter packages and guides directly from our integrated code workspace.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
